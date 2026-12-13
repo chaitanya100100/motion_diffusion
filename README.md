@@ -31,8 +31,8 @@ motion (`v1_ait` representation) from a head trajectory. The trajectory is cente
 or gravity is needed.
 
 > If you came here to run the **full EgoMo3R pipeline** (joint motion and scene reconstruction from an egocentric
-> video), set up this repository first and then follow the README of
-> [chaitanya100100/EgoMo3R](https://github.com/chaitanya100100/EgoMo3R), which installs into this same environment.
+> video), start from the README of [chaitanya100100/EgoMo3R](https://github.com/chaitanya100100/EgoMo3R) instead.
+> It clones this repository into its own `third_party/` and covers the whole setup, including the steps below.
 
 1. **SMPL-X.** Register at https://smpl-x.is.tue.mpg.de and put `SMPLX_NEUTRAL.npz` at
    `data/smpl_data/smplx/SMPLX_NEUTRAL.npz`.
